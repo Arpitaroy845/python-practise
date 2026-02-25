@@ -1,0 +1,9 @@
+#WAP to print Hello World
+print("Hello World")
+
+
+
+
+
+
+arpita
